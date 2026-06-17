@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# veri ve ciktilar
+data/
+cache/
+*.npy
+submission.csv
+
+# model agirliklari / checkpoint'ler
+*.bin
+*.safetensors
+checkpoints/
+
+# ortam
+.venv/
+venv/
+.env
+
+# editor / os
+.vscode/
+.idea/
+.DS_Store
